@@ -1,7 +1,5 @@
 # Code cho KHÓA LUẬN TỐT NGHIỆP (KLTN) — Cloud, GRU/LSTM, DQN-CAECO
 
-Không gồm App và Node ESP32 (bạn đã giữ bản đúng, không cần gửi lại).
-
 ## Cấu trúc
 
 ```
@@ -38,19 +36,3 @@ GRU_LSTM_train/          Notebook huấn luyện GRU (Edge) và LSTM (Cloud), b�
   results_reference/         Log/report gốc (gru_log.txt, lstm_test_report.txt, data_stats.txt...) để
                               đối chiếu khi chạy lại 2 notebook trên
 
-  Lưu ý: 2 notebook KHÔNG có chú thích/giải thích thêm ngoài tiêu đề "Cell n" đánh dấu từng bước —
-  giữ nguyên code gốc, không thêm bớt nội dung.
-```
-
-## ⚠️ CHƯA TÌM THẤY: code Edge (vòng lặp chính chạy trên Raspberry Pi 5)
-
-Tôi đã rà toàn bộ không gian làm việc của phiên này (tìm theo RPi.GPIO, gpiozero, smbus, LoRa,
-SX1278, cổng serial nhận dữ liệu từ Node, v.v.) nhưng KHÔNG tìm thấy code vòng lặp chính của Edge —
-tức phần: nhận dữ liệu LoRa từ Node ESP32, chạy GRU + DQN-CAECO để quyết định, điều khiển LCD/LED/còi/
-mái che/bơm qua GPIO, hỏi Cloud mỗi 2 giây để nhận lệnh thủ công, ghi Firestore.
-
-Có thể vì phần này chưa từng được tải lên trong phiên làm việc này (chỉ tồn tại trên Raspberry Pi 5
-thật của bạn), khác với Cloud/DQN-CAECO/GRU-LSTM ở trên vốn đã được tải lên và xử lý qua nhiều lần
-trong các phiên trước. Nếu bạn cần tôi rà soát/cập nhật phần Edge này, vui lòng gửi lại đúng thư mục
-code đang chạy trên Raspberry Pi 5 (ví dụ: file main loop, cấu hình GPIO, phần gọi GRU/DQN-CAECO tại
-Edge) để tôi đối chiếu và tổng hợp, tương tự như đã làm với Cloud.
