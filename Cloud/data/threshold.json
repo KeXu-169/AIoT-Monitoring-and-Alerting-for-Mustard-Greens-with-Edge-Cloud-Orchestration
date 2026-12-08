@@ -1,0 +1,8 @@
+{
+  "ph": {"min": 5.8, "max": 6.3, "unit": "", "note": "toi uu cho dat xam bac mau"},
+  "ec": {"min": 0.5, "max": 2.0, "unit": "mS/cm", "note": "vuot tran gay chay la"},
+  "soil_humidity": {"min": 18, "max": 60, "unit": "% VMC", "note": "duoi san de kho han"},
+  "air_temp": {"min": 18, "max": 30, "unit": "C"},
+  "air_humidity": {"min": 55, "max": 85, "unit": "%"},
+  "light": {"min": 0, "max": 25000, "unit": "lux"}
+}

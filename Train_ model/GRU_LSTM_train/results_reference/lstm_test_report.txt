@@ -1,0 +1,6 @@
+Target                 MAE    RMSE      R2
+SoilHumidity(%)      5.581   7.403   0.666
+AirTemp(C)           2.193   3.274   0.705
+AirHumidity(%)       9.017  12.365   0.567
+SoilTemp(C)          0.916   1.095   0.695
+Test MSE (scaled) = 0.761

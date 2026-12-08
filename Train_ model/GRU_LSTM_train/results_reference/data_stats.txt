@@ -1,0 +1,20 @@
+merged 53179 {('test', 'real'): 13206, ('train', 'synthetic'): 34058, ('val', 'real'): 5915}
+real: rows 19121 range 2026-07-06 08:55:00 -> 2026-07-31 18:02:00 days_with_data 18 per_day min 191 max 2017 mean 1062; dup_ts rows 10832 (ts 5416); distinct minutes 13705; gaps>5min 31
+synthetic: rows 34058 range 2026-06-01 09:09:00 -> 2026-06-30 09:24:00 days_with_data 29 per_day min 21 max 2011 mean 1174; dup_ts rows 19280 (ts 9640); distinct minutes 24418; gaps>5min 20
+real missing days: ['2026-07-16', '2026-07-17', '2026-07-18', '2026-07-25', '2026-07-26', '2026-07-27', '2026-07-28', '2026-07-29']
+synthetic missing days: ['2026-06-18']
+clean removed 221 {'real': 221} pH<3.5: 212 {datetime.date(2026, 7, 8): 167, datetime.date(2026, 7, 7): 44, datetime.date(2026, 7, 31): 1} SH<5: 9 {datetime.date(2026, 7, 30): 9}
+labeled 52958
+ALL {'N': '29607 (55.9%)', 'W': '20092 (37.9%)', 'D': '3259 (6.2%)'}
+real 18900 {'N': '10790 (57.1%)', 'W': '6941 (36.7%)', 'D': '1169 (6.2%)'}
+synthetic 34058 {'N': '18817 (55.2%)', 'W': '13151 (38.6%)', 'D': '2090 (6.1%)'}
+test 13196 {'N': '7024 (53.2%)', 'W': '5003 (37.9%)', 'D': '1169 (8.9%)'}
+train 34058 {'N': '18817 (55.2%)', 'W': '13151 (38.6%)', 'D': '2090 (6.1%)'}
+val 5704 {'N': '3766 (66.0%)', 'W': '1938 (34.0%)', 'D': '0 (0.0%)'}
+HS max all/real/syn 7.5 7.5 6.0
+real {'N(mg/kg)': np.float64(0.84), 'P(mg/kg)': np.float64(0.96), 'K(mg/kg)': np.float64(0.32)}
+all {'N(mg/kg)': np.float64(0.98), 'P(mg/kg)': np.float64(0.99), 'K(mg/kg)': np.float64(0.84)}
+real samples/min (mean over minutes with data) 1.4 -> approx s/sample 43.0
+synthetic samples/min (mean over minutes with data) 1.39 -> approx s/sample 43.0
+real Battery(V): 5.76–11.83; Light(lux): 0–44052.5; AirTemp(C): 24.32–47.84; AirHumidity(%): 31.43–99.99; SoilTemp(C): 25.86–35.1; SoilHumidity(%): 0–69; pH: 0.41–8.14; N(mg/kg): 40–84; P(mg/kg): 45–115; K(mg/kg): 95–230; EC(uS/cm): 650–1590
+synthetic Battery(V): 6.14–11.9; Light(lux): 0–37471.6; AirTemp(C): 22.01–41.95; AirHumidity(%): 48.08–99.99; SoilTemp(C): 26.2–36.5; SoilHumidity(%): 35.7–61.3; pH: 5.9–6.6; N(mg/kg): 57–68; P(mg/kg): 64–80; K(mg/kg): 122–160; EC(uS/cm): 916–1146

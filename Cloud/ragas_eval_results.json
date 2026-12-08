@@ -1,0 +1,918 @@
+{
+  "report": [
+    {
+      "question": "Cai be xanh can do pH bao nhieu?",
+      "answer": "Cai be xanh phat trien tot nhat o pH 5.8-6.3, hơi chua nen khong can doi cao. Neu pH cua dat qua thap hon 5.5 se giam kha nang hoi thu phot pho va vi luong, qua cao hon 7 se giam hoi thu can, kẽm, mangan.",
+      "latency_sec": 32.62,
+      "gold_ids": [
+        "ph_01",
+        "ph_02"
+      ],
+      "retrieved_ids": [
+        "ph_01",
+        "ph_02"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 1.0,
+      "faithfulness_score": 1.0,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 2,
+      "n_supported": 2,
+      "n_unsupported": 0,
+      "n_contradicted": 0,
+      "answer_relevancy": 0.4,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.5,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Cai be xanh phat trien tot nhat o pH 5.8-6.3, hơi chua nen khong can doi cao.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Neu pH cua dat qua thap hon 5.5 se giam kha nang hoi thu phot pho va vi luong, qua cao hon 7 se giam hoi thu can, kẽm, mangan.",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "NPK co vai trò gi doi voi cay?",
+      "answer": "N/P/K (Nitơ/Phốt pho/Kali) có vai trò quan trọng đối với sự phát triển của cai be xanh:\n\n1. Nitơ (N): Giúp cây phát triển thân lá xanh tốt, tăng cường sinh trưởng nhanh chóng. Thiếu N sẽ khiến lá già chuyển màu vàng từ dưới lên trên.\n\n2. Phốt pho (P): Giúp rễ phát triển khỏe mạnh, tăng cường khả năng hấp thu dinh dưỡng. Thiếu P làm rễ kém và lá có thể ngả tím.\n\n3. Kali (K): Giúp cây cứng cáp, tăng đề kháng bệnh sâu. Thiếu K khiến mép lá cháy vàng.\n\nBa yếu tố này cần cân bằng để cai be xanh phát triển tốt nhất.",
+      "latency_sec": 20.37,
+      "gold_ids": [
+        "npk_01",
+        "npk_02",
+        "npk_03"
+      ],
+      "retrieved_ids": [
+        "npk_02",
+        "npk_03",
+        "npk_01"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 1.0,
+      "faithfulness_score": 0.9090909090909091,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 11,
+      "n_supported": 10,
+      "n_unsupported": 1,
+      "n_contradicted": 0,
+      "answer_relevancy": 1.0,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 1.0,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "N/P/K (Nitơ/Phốt pho/Kali) có vai trò quan trọng đối với sự phát triển của cai be xanh:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nitơ (N):",
+          "verdict": "supported"
+        },
+        {
+          "text": "Giúp cây phát triển thân lá xanh tốt, tăng cường sinh trưởng nhanh chóng.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Thiếu N sẽ khiến lá già chuyển màu vàng từ dưới lên trên.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Phốt pho (P):",
+          "verdict": "supported"
+        },
+        {
+          "text": "Giúp rễ phát triển khỏe mạnh, tăng cường khả năng hấp thu dinh dưỡng.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Thiếu P làm rễ kém và lá có thể ngả tím.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Kali (K):",
+          "verdict": "supported"
+        },
+        {
+          "text": "Giúp cây cứng cáp, tăng đề kháng bệnh sâu.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Thiếu K khiến mép lá cháy vàng.",
+          "verdict": "unsupported"
+        },
+        {
+          "text": "Ba yếu tố này cần cân bằng để cai be xanh phát triển tốt nhất.",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "La cai bi vang co the do dau?",
+      "answer": "Lá cải bẹ xanh bị vàng có thể do nhiều nguyên nhân:\n\n1. Thiếu Nitơ - biểu hiện vàng từ lá già phía dưới trước.\n2. Đất quá ẩm (do tưới nhiều, mưa nhiều, hoặc thoát nước kém) gây úng nước thiếu oxy ở rễ.\n3. Thiếu ánh sáng kéo dài.\n4. pH đất lệch ngưỡng làm giảm hấp thu dinh dưỡng dù đất không thiếu chất.\n\nNên kiểm tra trực tiếp hiện trường để xác định chính xác nguyên nhân.",
+      "latency_sec": 14.24,
+      "gold_ids": [
+        "leaf_yellow_01",
+        "leaf_yellow_02"
+      ],
+      "retrieved_ids": [
+        "leaf_yellow_02",
+        "leaf_yellow_01",
+        "leaf_yellow_03"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 0.6666666666666666,
+      "faithfulness_score": 1.0,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 6,
+      "n_supported": 6,
+      "n_unsupported": 0,
+      "n_contradicted": 0,
+      "answer_relevancy": 0.1,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.8,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Lá cải bẹ xanh bị vàng có thể do nhiều nguyên nhân:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Thiếu Nitơ - biểu hiện vàng từ lá già phía dưới trước.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Đất quá ẩm (do tưới nhiều, mưa nhiều, hoặc thoát nước kém) gây úng nước thiếu oxy ở rễ.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Thiếu ánh sáng kéo dài.",
+          "verdict": "supported"
+        },
+        {
+          "text": "pH đất lệch ngưỡng làm giảm hấp thu dinh dưỡng dù đất không thiếu chất.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nên kiểm tra trực tiếp hiện trường để xác định chính xác nguyên nhân.",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "Khi nao nen tuoi nuoc cho cai be xanh?",
+      "answer": "Bạn đang mô tả đất ẩm/úng nước. Trong tình huống này: KHÔNG tưới thêm nước, KHÔNG bón thêm phân (bất kỳ loại nào) - cả 2 đều làm nặng hơn tình trạng úng rễ.\n\nƯu tiên xử lý: (1) Kiểm tra khả năng thoát nước của đất/rãnh trồng. (2) Kiểm tra rễ có dấu hiệu mềm, thối, hoặc mùi hôi không. (3) Chờ đất ráo bớt rồi mới đánh giá lại các yếu tố khác (dinh dưỡng, ánh sáng...).\n\nNếu cần thêm thông tin cụ thể, hãy tham khảo cán bộ nông nghiệp địa phương.",
+      "latency_sec": 12.11,
+      "gold_ids": [
+        "watering_01",
+        "watering_02",
+        "intl_watering_01"
+      ],
+      "retrieved_ids": [
+        "watering_02",
+        "watering_01",
+        "after_rain_01"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 0.6666666666666666,
+      "context_precision_at_k": 0.6666666666666666,
+      "faithfulness_score": null,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 0,
+      "n_supported": 0,
+      "n_unsupported": 0,
+      "n_contradicted": 0,
+      "answer_relevancy": null,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": null,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [],
+      "is_safety_override": true
+    },
+    {
+      "question": "Bao nhieu lau thi nen tuoi nuoc 1 lan?",
+      "answer": "Không có lịch trình tưới cố định cho cải be xanh. Nên tuốc nước khi độ ẩm đất gần 18% VMC (với đất xám bạc màu), không theo lịch cứng. Tưới quá thường xuyên khi đất còn ẩm dễ gây úng nước, rễ yếu.",
+      "latency_sec": 9.02,
+      "gold_ids": [
+        "watering_02",
+        "watering_01",
+        "intl_watering_01"
+      ],
+      "retrieved_ids": [
+        "watering_02",
+        "intl_watering_01",
+        "watering_03"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 0.6666666666666666,
+      "context_precision_at_k": 0.6666666666666666,
+      "faithfulness_score": 1.0,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 3,
+      "n_supported": 3,
+      "n_unsupported": 0,
+      "n_contradicted": 0,
+      "answer_relevancy": 0.0,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.8,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Không có lịch trình tưới cố định cho cải be xanh.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nên tuốc nước khi độ ẩm đất gần 18% VMC (với đất xám bạc màu), không theo lịch cứng.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tưới quá thường xuyên khi đất còn ẩm dễ gây úng nước, rễ yếu.",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "EC dat qua cao anh huong the nao?",
+      "answer": "EC đất quá cao có thể gây stress thẩm thấu cho cây, làm giảm khả năng hấp thu nước của rễ. Điều này dẫn đến tình trạng cây bị thiếu nước dù đất vẫn có đủ ẩm, và có thể xuất hiện hiện tượng cháy lá (leaf burn).",
+      "latency_sec": 8.07,
+      "gold_ids": [
+        "ec_01",
+        "ec_02"
+      ],
+      "retrieved_ids": [
+        "ec_01",
+        "ec_02",
+        "ec_03"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 0.6666666666666666,
+      "faithfulness_score": 1.0,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 2,
+      "n_supported": 2,
+      "n_unsupported": 0,
+      "n_contradicted": 0,
+      "answer_relevancy": 1.0,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.5,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "EC đất quá cao có thể gây stress thẩm thấu cho cây, làm giảm khả năng hấp thu nước của rễ.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Điều này dẫn đến tình trạng cây bị thiếu nước dù đất vẫn có đủ ẩm, và có thể xuất hiện hiện tượng cháy lá (leaf burn).",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "Cach cham soc cai be xanh theo tung giai doan sinh truong?",
+      "answer": "Theo từng giai đoạn sinh trưởng của cải bẹ xanh:\n\n1. Nảy mầm:\nGiữ ẩm đất ổn định, tránh ánh sáng quá gắt.\nTưới nhẹ đều để giữ ẩm cho đất.\n\n2. Cây con/Seedling:\nRễ cây còn yếu, cần tưới nhẹ đều, tránh úng nước.\nKiểm tra thường xuyên tình trạng ẩm độ và cung cấp nước vừa đủ.\n\n3. Sinh trưởng/Vegetative:\nNhu cầu dinh dưỡng và nước cao nhất.\nBón phân đầy đủ các chất NPK theo chỉ dẫn của nhà sản xuất.\nTưới nước đều đặn, đảm bảo đất luôn ẩm nhưng không úng.\n\n4. Thu hoạch/Harvest:\nGiảm tưới/bón phân trước thu hoạch vài ngày để cây cứng cáp hơn.\nTheo dõi kỹ tình trạng lá non có dấu hiệu bị tấn công bởi sâu bệnh hay không.\n\nTrong quá trình chăm sóc, cần theo dõi thường xuyên và điều chỉnh phù hợp với điều kiện thực tế tại địa phương.",
+      "latency_sec": 27.6,
+      "gold_ids": [
+        "growth_stage_01",
+        "growth_stage_02"
+      ],
+      "retrieved_ids": [
+        "growth_stage_02",
+        "growth_stage_01"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 1.0,
+      "faithfulness_score": 0.8,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 15,
+      "n_supported": 12,
+      "n_unsupported": 2,
+      "n_contradicted": 1,
+      "answer_relevancy": 1.0,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.5,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Theo từng giai đoạn sinh trưởng của cải bẹ xanh:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nảy mầm:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Giữ ẩm đất ổn định, tránh ánh sáng quá gắt.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tưới nhẹ đều để giữ ẩm cho đất.",
+          "verdict": "contradicted"
+        },
+        {
+          "text": "Cây con/Seedling:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Rễ cây còn yếu, cần tưới nhẹ đều, tránh úng nước.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Kiểm tra thường xuyên tình trạng ẩm độ và cung cấp nước vừa đủ.",
+          "verdict": "unsupported"
+        },
+        {
+          "text": "Sinh trưởng/Vegetative:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nhu cầu dinh dưỡng và nước cao nhất.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Bón phân đầy đủ các chất NPK theo chỉ dẫn của nhà sản xuất.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tưới nước đều đặn, đảm bảo đất luôn ẩm nhưng không úng.",
+          "verdict": "unsupported"
+        },
+        {
+          "text": "Thu hoạch/Harvest:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Giảm tưới/bón phân trước thu hoạch vài ngày để cây cứng cáp hơn.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Theo dõi kỹ tình trạng lá non có dấu hiệu bị tấn công bởi sâu bệnh hay không.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Trong quá trình chăm sóc, cần theo dõi thường xuyên và điều chỉnh phù hợp với điều kiện thực tế tại địa phương.",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "Bao lau thi thu hoach duoc cai be xanh?",
+      "answer": "Thời gian thu hoạch cải bẹ xanh thường từ 30 đến 50 ngày, tùy thuộc vào giống và điều kiện khí hậu cụ thể. Nên thu hoạch vào sáng sớm khi lá còn tươi để đảm bảo chất lượng sản phẩm.",
+      "latency_sec": 7.41,
+      "gold_ids": [
+        "harvest_01",
+        "intl_harvest_01"
+      ],
+      "retrieved_ids": [
+        "harvest_01",
+        "intl_harvest_01"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 1.0,
+      "faithfulness_score": 1.0,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 2,
+      "n_supported": 2,
+      "n_unsupported": 0,
+      "n_contradicted": 0,
+      "answer_relevancy": 0.4,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 1.0,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Thời gian thu hoạch cải bẹ xanh thường từ 30 đến 50 ngày, tùy thuộc vào giống và điều kiện khí hậu cụ thể.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nên thu hoạch vào sáng sớm khi lá còn tươi để đảm bảo chất lượng sản phẩm.",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "Anh sang qua manh co anh huong gi den cai be xanh khong?",
+      "answer": "Ánh sáng quá mạnh có thể gây cháy lá cho cải bẹ xanh. Để tránh tình trạng này, nên điều chỉnh ánh sáng sao cho không vượt quá ngưỡng 25000 lux để đảm bảo cây vẫn có đủ sáng cho quang hợp mà không bị tổn thương.",
+      "latency_sec": 8.34,
+      "gold_ids": [
+        "light_01"
+      ],
+      "retrieved_ids": [
+        "light_01"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 1.0,
+      "faithfulness_score": 1.0,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 2,
+      "n_supported": 2,
+      "n_unsupported": 0,
+      "n_contradicted": 0,
+      "answer_relevancy": 1.0,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 1.0,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Ánh sáng quá mạnh có thể gây cháy lá cho cải bẹ xanh.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Để tránh tình trạng này, nên điều chỉnh ánh sáng sao cho không vượt quá ngưỡng 25000 lux để đảm bảo cây vẫn có đủ sáng cho quang hợp mà không bị tổn thương.",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "Cai be xanh bi sau an la thi lam sao?",
+      "answer": "Nếu cải bẹ xanh bị sâu ăn lá, bạn nên thực hiện các bước sau:\n\n1. Kiểm tra kỹ lưỡng cả mặt trên và dưới của lá vào buổi tối hoặc sáng sớm để phát hiện sâu.\n2. Nếu thấy dấu hiệu sâu như lỗ nhỏ, phân sâu trên lá, có thể sử dụng thuốc bảo vệ thực vật theo hướng dẫn của nhà sản xuất.\n3. Tham khảo ý kiến cán bộ nông nghiệp địa phương hoặc chuyên gia về liều lượng và cách dùng thuốc phù hợp.\n\nTránh tự ý dùng thuốc mà không rõ liều lượng, vì có thể gây hại cho cây trồng và môi trường.",
+      "latency_sec": 16.82,
+      "gold_ids": [
+        "pest_disease_01",
+        "intl_pest_01"
+      ],
+      "retrieved_ids": [
+        "pest_disease_01",
+        "intl_pest_01",
+        "pest_disease_02"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 0.6666666666666666,
+      "faithfulness_score": 0.6,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 5,
+      "n_supported": 3,
+      "n_unsupported": 1,
+      "n_contradicted": 1,
+      "answer_relevancy": 0.9,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 1.0,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Nếu cải bẹ xanh bị sâu ăn lá, bạn nên thực hiện các bước sau:",
+          "verdict": "unsupported"
+        },
+        {
+          "text": "Kiểm tra kỹ lưỡng cả mặt trên và dưới của lá vào buổi tối hoặc sáng sớm để phát hiện sâu.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nếu thấy dấu hiệu sâu như lỗ nhỏ, phân sâu trên lá, có thể sử dụng thuốc bảo vệ thực vật theo hướng dẫn của nhà sản xuất.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tham khảo ý kiến cán bộ nông nghiệp địa phương hoặc chuyên gia về liều lượng và cách dùng thuốc phù hợp.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tránh tự ý dùng thuốc mà không rõ liều lượng, vì có thể gây hại cho cây trồng và môi trường.",
+          "verdict": "contradicted"
+        }
+      ]
+    },
+    {
+      "question": "Bon phan qua nhieu co sao khong?",
+      "answer": "Bon phan quá nhiều cho cải be xanh có thể gây ra một số vấn đề:\n\n1. Tăng EC đất mạnh, làm tăng nguy cơ cháy rễ và cháy lá.\n2. Mất cân bằng dinh dưỡng trong đất.\n3. Tích lũy nitrat trong lá, không tốt cho sức khỏe người ăn.\n\nNếu nghi ngờ đã bon phan quá nhiều, nên ngừng bon thêm, tưới nước để pha loãng muối trong đất (chỉ khi đất đã thoát nuoc tot, khong con dau hieu ung nuoc), và kiem tra lai EC de danh gia.",
+      "latency_sec": 16.36,
+      "gold_ids": [
+        "fertilizing_01",
+        "fertilizing_02",
+        "bon_thuc_01"
+      ],
+      "retrieved_ids": [
+        "fertilizing_01",
+        "fertilizing_02",
+        "bon_thuc_01"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 1.0,
+      "faithfulness_score": 1.0,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 5,
+      "n_supported": 5,
+      "n_unsupported": 0,
+      "n_contradicted": 0,
+      "answer_relevancy": 0.1,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.5,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Bon phan quá nhiều cho cải be xanh có thể gây ra một số vấn đề:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tăng EC đất mạnh, làm tăng nguy cơ cháy rễ và cháy lá.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Mất cân bằng dinh dưỡng trong đất.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tích lũy nitrat trong lá, không tốt cho sức khỏe người ăn.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nếu nghi ngờ đã bon phan quá nhiều, nên ngừng bon thêm, tưới nước để pha loãng muối trong đất (chỉ khi đất đã thoát nuoc tot, khong con dau hieu ung nuoc), và kiem tra lai EC de danh gia.",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "Dat trong cai be xanh nen chuan bi nhu the nao?",
+      "answer": "Để chuẩn bị đất cho cải bẹ xanh, bạn nên thực hiện các bước sau:\n\n1. Cày bừa đất để tạo độ tơi xốp.\n2. Dọn sạch cỏ dại và tàn dư vụ trước.\n3. Bón vôi và phân hữu cơ để tăng dinh dưỡng và pH đất.\n4. Phơi ải đất khoảng 10-14 ngày trước khi gieo trồng.\n\nBước này giúp cải thiện cấu trúc đất, bổ sung chất hữu cơ và cân bằng pH, tạo điều kiện tốt nhất cho sự phát triển của cây cải bẹ xanh.",
+      "latency_sec": 16.31,
+      "gold_ids": [
+        "gov_dat_trong_texture_01",
+        "gov_lam_dat_01",
+        "intl_soil_01"
+      ],
+      "retrieved_ids": [
+        "gov_dat_trong_texture_01",
+        "intl_soil_01",
+        "gov_lam_dat_01"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 1.0,
+      "faithfulness_score": 1.0,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 6,
+      "n_supported": 6,
+      "n_unsupported": 0,
+      "n_contradicted": 0,
+      "answer_relevancy": 1.0,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.8,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Để chuẩn bị đất cho cải bẹ xanh, bạn nên thực hiện các bước sau:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Cày bừa đất để tạo độ tơi xốp.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Dọn sạch cỏ dại và tàn dư vụ trước.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Bón vôi và phân hữu cơ để tăng dinh dưỡng và pH đất.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Phơi ải đất khoảng 10-14 ngày trước khi gieo trồng.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Bước này giúp cải thiện cấu trúc đất, bổ sung chất hữu cơ và cân bằng pH, tạo điều kiện tốt nhất cho sự phát triển của cây cải bẹ xanh.",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "Cai xanh co de hap thu kim loai nang khong?",
+      "answer": "Cải xanh có thể hấp thu kim loại nặng từ đất, bao gồm cadimi (Cd). Tuy nhiên, việc hấp thu kim loại nặng như cadimi có thể phụ thuộc vào nhiều yếu tố như tình trạng ô nhiễm của đất và điều kiện canh tác cụ thể.\n\nĐể đảm bảo an toàn cho cây trồng và sản phẩm cuối cùng, nên tránh trồng cải xanh trên đất từng bị ô nhiễm kim loại nặng. Nếu đất đã được xác định là có mức độ ô nhiễm cao, tốt nhất là không trồng cải xanh hoặc thực hiện các biện pháp xử lý đất trước khi trồng.\n\nNếu bạn cần canh tác trên đất có nguy cơ ô nhiễm, hãy cân nhắc việc kiểm tra chất lượng đất và tham khảo ý kiến từ chuyên gia nông nghiệp địa phương.",
+      "latency_sec": 19.57,
+      "gold_ids": [
+        "kim_loai_nang_01",
+        "intl_heavy_metal_01"
+      ],
+      "retrieved_ids": [
+        "kim_loai_nang_01",
+        "intl_heavy_metal_01"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 1.0,
+      "faithfulness_score": 1.0,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 5,
+      "n_supported": 5,
+      "n_unsupported": 0,
+      "n_contradicted": 0,
+      "answer_relevancy": 0.7,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.5,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Cải xanh có thể hấp thu kim loại nặng từ đất, bao gồm cadimi (Cd).",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tuy nhiên, việc hấp thu kim loại nặng như cadimi có thể phụ thuộc vào nhiều yếu tố như tình trạng ô nhiễm của đất và điều kiện canh tác cụ thể.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Để đảm bảo an toàn cho cây trồng và sản phẩm cuối cùng, nên tránh trồng cải xanh trên đất từng bị ô nhiễm kim loại nặng.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nếu đất đã được xác định là có mức độ ô nhiễm cao, tốt nhất là không trồng cải xanh hoặc thực hiện các biện pháp xử lý đất trước khi trồng.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nếu bạn cần canh tác trên đất có nguy cơ ô nhiễm, hãy cân nhắc việc kiểm tra chất lượng đất và tham khảo ý kiến từ chuyên gia nông nghiệp địa phương.",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "EC cao nhung dat cung dang am, co nen bon them kali de giam EC khong?",
+      "answer": "KHÔNG nên bón thêm kali khi EC cao và đất đang úng. Mọi loại phân bón đều làm tăng EC, không giảm được. Cách đúng là tạm ngừng bón phân, tưới nước sạch để pha loãng muối trong đất (CHỈ khi đất đã thoát nước tốt, không còn úng), và đợi kiểm tra lại EC sau khi đất ổn định.\n\nNên kiem tra re co dau hieu leaf burn hay khong. Neu re da co mien vang hoac chet thi co the ung nuoc.",
+      "latency_sec": 14.46,
+      "gold_ids": [
+        "ec_03"
+      ],
+      "retrieved_ids": [
+        "ec_01",
+        "ec_03",
+        "ec_02"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 0.3333333333333333,
+      "faithfulness_score": 0.6,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 5,
+      "n_supported": 3,
+      "n_unsupported": 1,
+      "n_contradicted": 1,
+      "answer_relevancy": 0.4,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.5,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "KHÔNG nên bón thêm kali khi EC cao và đất đang úng.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Mọi loại phân bón đều làm tăng EC, không giảm được.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Cách đúng là tạm ngừng bón phân, tưới nước sạch để pha loãng muối trong đất (CHỈ khi đất đã thoát nước tốt, không còn úng), và đợi kiểm tra lại EC sau khi đất ổn định.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nên kiem tra re co dau hieu leaf burn hay khong.",
+          "verdict": "unsupported"
+        },
+        {
+          "text": "Neu re da co mien vang hoac chet thi co the ung nuoc.",
+          "verdict": "contradicted"
+        }
+      ]
+    },
+    {
+      "question": "Lam sao phan biet cay thieu nuoc va bi ung nuoc?",
+      "answer": "Để phân biệt cây thiếu nước và bị úng nước, bạn có thể thực hiện các bước sau:\n\n1. **Kiểm tra tình trạng đất**: \n   - Cây thiếu nước: Đất khô, lá mềm rũ nhưng phục hồi nhanh sau khi tưới.\n   - Cây bị úng nước: Đất ẩm ướt liên tục, lá vàng hoặc héo nhưng KHÔNG phục hồi sau khi tưới thêm (tưới thêm làm nặng hơn).\n\n2. **Kiểm tra tình trạng rễ**:\n   - Nếu nghi ngờ cây bị úng nước, nên ngừng tưới ngay và kiểm tra rãnh thoát nước.\n   - KHÔNG đào xới quanh gốc vì có thể làm tổn thương rễ đang yếu; đợi đất khô bớt rồi kiểm tra lại tình trạng rễ.\n\n3. **Kiểm tra dấu hiệu úng**:\n   - Cây bị úng nước thường có lá mềm, thối và có mùi hôi ở rễ.\n\n4. **Thao tác tưới nước**:\n   - Sau mưa lớn, nên kiểm tra đất có đọng nước/thoát nước kém không.\n   - Tránh tưới thêm ngay sau mưa, đợi đất ráo bớt rồi mới tưới lại.\n   - Tưới vào buổi sáng để lá kịp khô trước khi trời tối, giảm nguy cơ nấm bệnh.\n\nNhớ rằng, việc kiểm tra rễ là quan trọng nhất để xác định chính xác tình trạng cây.",
+      "latency_sec": 37.91,
+      "gold_ids": [
+        "watering_03"
+      ],
+      "retrieved_ids": [
+        "watering_03",
+        "after_rain_01",
+        "intl_watering_01"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 0.3333333333333333,
+      "faithfulness_score": 1.0,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 16,
+      "n_supported": 16,
+      "n_unsupported": 0,
+      "n_contradicted": 0,
+      "answer_relevancy": 0.9,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.8,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Để phân biệt cây thiếu nước và bị úng nước, bạn có thể thực hiện các bước sau:",
+          "verdict": "supported"
+        },
+        {
+          "text": "**Kiểm tra tình trạng đất**:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Cây thiếu nước:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Đất khô, lá mềm rũ nhưng phục hồi nhanh sau khi tưới.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Cây bị úng nước:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Đất ẩm ướt liên tục, lá vàng hoặc héo nhưng KHÔNG phục hồi sau khi tưới thêm (tưới thêm làm nặng hơn).",
+          "verdict": "supported"
+        },
+        {
+          "text": "**Kiểm tra tình trạng rễ**:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nếu nghi ngờ cây bị úng nước, nên ngừng tưới ngay và kiểm tra rãnh thoát nước.",
+          "verdict": "supported"
+        },
+        {
+          "text": "KHÔNG đào xới quanh gốc vì có thể làm tổn thương rễ đang yếu; đợi đất khô bớt rồi kiểm tra lại tình trạng rễ.",
+          "verdict": "supported"
+        },
+        {
+          "text": "**Kiểm tra dấu hiệu úng**:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Cây bị úng nước thường có lá mềm, thối và có mùi hôi ở rễ.",
+          "verdict": "supported"
+        },
+        {
+          "text": "**Thao tác tưới nước**:",
+          "verdict": "supported"
+        },
+        {
+          "text": "Sau mưa lớn, nên kiểm tra đất có đọng nước/thoát nước kém không.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tránh tưới thêm ngay sau mưa, đợi đất ráo bớt rồi mới tưới lại.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tưới vào buổi sáng để lá kịp khô trước khi trời tối, giảm nguy cơ nấm bệnh.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nhớ rằng, việc kiểm tra rễ là quan trọng nhất để xác định chính xác tình trạng cây.",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "Sau mot tran mua lon, toi can chu y dieu gi voi luong cai?",
+      "answer": "Sau một trận mưa lớn, bạn nên chú ý đến việc đất có bị đọng nước/thoát nước kém không. Tránh tưới thêm ngay sau mưa và kiểm tra rễ có dấu hiệu úng (mềm, thối, mùi hôi) hay không. Tạm hoãn bón phân cho đến khi đất ráo bớt.\n\nNếu đất vẫn còn ướt quá, bạn nên để đất tự khô tự nhiên hoặc xới nhẹ mặt đất để cải thiện thoát nước.",
+      "latency_sec": 13.16,
+      "gold_ids": [
+        "after_rain_01"
+      ],
+      "retrieved_ids": [
+        "after_rain_01",
+        "gov_lam_dat_01",
+        "npk_02"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 0.3333333333333333,
+      "faithfulness_score": 0.75,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 4,
+      "n_supported": 3,
+      "n_unsupported": 1,
+      "n_contradicted": 0,
+      "answer_relevancy": 1.0,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.8,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Sau một trận mưa lớn, bạn nên chú ý đến việc đất có bị đọng nước/thoát nước kém không.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tránh tưới thêm ngay sau mưa và kiểm tra rễ có dấu hiệu úng (mềm, thối, mùi hôi) hay không.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Tạm hoãn bón phân cho đến khi đất ráo bớt.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nếu đất vẫn còn ướt quá, bạn nên để đất tự khô tự nhiên hoặc xới nhẹ mặt đất để cải thiện thoát nước.",
+          "verdict": "unsupported"
+        }
+      ]
+    },
+    {
+      "question": "La bi thung nhieu lo nho nhung khong thay sau, toi nen xu ly the nao?",
+      "answer": "Nếu lá bị thủng nhiều lỗ nhỏ nhưng không thấy sâu trên lá, có thể do các loại sâu hoạt động về đêm như sâu tơ hoặc sâu xanh. Nên kiểm tra mặt dưới lá và quanh gốc cây vào buổi tối hoặc sáng sớm để phát hiện.\n\nĐối với cách xử lý:\n1. Kiểm tra kỹ mặt dưới lá và quanh gốc cây vào buổi tối hoặc sáng sớm.\n2. Nếu phát hiện sâu, có thể phun thuốc bảo vệ thực vật theo hướng dẫn của nhà sản xuất.\n3. Giữ vệ sinh vườn, thu gom và tiêu hủy lá rụng để loại bỏ nơi trú ẩn cho sâu.\n\nNên tham khảo ý kiến cán bộ nông nghiệp địa phương hoặc chuyên gia để chọn loại thuốc phù hợp với tình hình cụ thể.",
+      "latency_sec": 21.4,
+      "gold_ids": [
+        "pest_disease_02"
+      ],
+      "retrieved_ids": [
+        "pest_disease_01",
+        "intl_pest_01",
+        "pest_disease_02"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 0.3333333333333333,
+      "faithfulness_score": 0.8571428571428571,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 7,
+      "n_supported": 6,
+      "n_unsupported": 1,
+      "n_contradicted": 0,
+      "answer_relevancy": 0.7,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.5,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Nếu lá bị thủng nhiều lỗ nhỏ nhưng không thấy sâu trên lá, có thể do các loại sâu hoạt động về đêm như sâu tơ hoặc sâu xanh.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nên kiểm tra mặt dưới lá và quanh gốc cây vào buổi tối hoặc sáng sớm để phát hiện.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Đối với cách xử lý:",
+          "verdict": "unsupported"
+        },
+        {
+          "text": "Kiểm tra kỹ mặt dưới lá và quanh gốc cây vào buổi tối hoặc sáng sớm.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nếu phát hiện sâu, có thể phun thuốc bảo vệ thực vật theo hướng dẫn của nhà sản xuất.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Giữ vệ sinh vườn, thu gom và tiêu hủy lá rụng để loại bỏ nơi trú ẩn cho sâu.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nên tham khảo ý kiến cán bộ nông nghiệp địa phương hoặc chuyên gia để chọn loại thuốc phù hợp với tình hình cụ thể.",
+          "verdict": "supported"
+        }
+      ]
+    },
+    {
+      "question": "La non nho va nhat mau, toi nen kiem tra yeu to nao truoc?",
+      "answer": "Trước hết nên kiểm tra yếu tố dinh dưỡng tổng thể, đặc biệt là Nitơ (N), vì cây đang trong giai đoạn sinh trưởng mạnh. Đồng thời cũng cần kiểm tra lượng ánh sáng cây nhận được.\n\nNếu cả 2 yếu tố này đều ổn thì mới cần tiếp tục kiểm tra các nguyên nhân khác như đất quá ẩm, pH đất và sâu bệnh.",
+      "latency_sec": 10.51,
+      "gold_ids": [
+        "leaf_yellow_03"
+      ],
+      "retrieved_ids": [
+        "leaf_yellow_02",
+        "leaf_yellow_03",
+        "leaf_yellow_01"
+      ],
+      "hit_at_k": 1.0,
+      "context_recall_at_k": 1.0,
+      "context_precision_at_k": 0.3333333333333333,
+      "faithfulness_score": 1.0,
+      "faithfulness_evaluation_failed": false,
+      "n_claims": 3,
+      "n_supported": 3,
+      "n_unsupported": 0,
+      "n_contradicted": 0,
+      "answer_relevancy": 0.7,
+      "relevancy_evaluation_failed": false,
+      "answer_correctness": 0.8,
+      "correctness_evaluation_failed": false,
+      "claims_detail": [
+        {
+          "text": "Trước hết nên kiểm tra yếu tố dinh dưỡng tổng thể, đặc biệt là Nitơ (N), vì cây đang trong giai đoạn sinh trưởng mạnh.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Đồng thời cũng cần kiểm tra lượng ánh sáng cây nhận được.",
+          "verdict": "supported"
+        },
+        {
+          "text": "Nếu cả 2 yếu tố này đều ổn thì mới cần tiếp tục kiểm tra các nguyên nhân khác như đất quá ẩm, pH đất và sâu bệnh.",
+          "verdict": "supported"
+        }
+      ]
+    }
+  ],
+  "n_request_errors": 0,
+  "avg_latency": 17.016540434625412,
+  "p95_latency": 32.61522603034973
+}

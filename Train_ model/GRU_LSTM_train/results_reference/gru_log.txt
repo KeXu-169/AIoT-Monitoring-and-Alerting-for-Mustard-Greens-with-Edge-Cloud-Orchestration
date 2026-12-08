@@ -1,0 +1,78 @@
+Cấu hình gán nhãn: v2 | cận nhãn: 2.0 / 4.0
+Đặc trưng: ['AirTemp(C)', 'AirHumidity(%)', 'SoilTemp(C)', 'SoilHumidity(%)', 'pH', 'AirTemp_Score', 'AirHumidity_Score', 'SoilTemp_Score', 'SoilHumidity_Score', 'pH_Score', 'HealthScore']
+Cua so: train(tong hop 06) (33764, 15, 11) val(thuc) (5511, 15, 11) test(thuc) (12940, 15, 11)
+Nhan train: [18601 13087  2076] | val: [3710 1801    0] | test: [6901 4900 1139]
+Tổng hợp train/val/test: (30000, 15, 11) (4000, 15, 11) (6000, 15, 11) | nhãn train: [10000 10000 10000]
+OK: nhãn tổng hợp khớp công thức
+Train: (63764, 15, 11) | nhãn: [28601 23087 12076] | Val: (9511, 15, 11)
+Class weights: tensor([0.7431, 0.9206, 1.7601])
+Epoch  1 | train_loss=0.2259 | val_macro_f1=0.9645
+Epoch  2 | train_loss=0.0496 | val_macro_f1=0.9979
+Epoch  3 | train_loss=0.0157 | val_macro_f1=0.9996
+Epoch  4 | train_loss=0.0077 | val_macro_f1=0.9998
+Epoch  5 | train_loss=0.0048 | val_macro_f1=0.9998
+Epoch  6 | train_loss=0.0026 | val_macro_f1=0.9998
+Epoch  7 | train_loss=0.0019 | val_macro_f1=1.0000
+Epoch  8 | train_loss=0.0012 | val_macro_f1=1.0000
+Epoch  9 | train_loss=0.0012 | val_macro_f1=1.0000
+Epoch 10 | train_loss=0.0013 | val_macro_f1=1.0000
+Epoch 11 | train_loss=0.0005 | val_macro_f1=1.0000
+Epoch 12 | train_loss=0.0007 | val_macro_f1=1.0000
+Epoch 13 | train_loss=0.0005 | val_macro_f1=1.0000
+Early stopping.
+
+Best val macro F1: 1.0
+======================================================================
+TEST THẬT (tháng 7, chưa thấy lúc train)
+Macro F1: 1.0 | Accuracy: 1.0
+              precision    recall  f1-score   support
+
+   Normal(0)     1.0000    1.0000    1.0000      6901
+  Warning(1)     1.0000    1.0000    1.0000      4900
+   Danger(2)     1.0000    1.0000    1.0000      1139
+
+    accuracy                         1.0000     12940
+   macro avg     1.0000    1.0000    1.0000     12940
+weighted avg     1.0000    1.0000    1.0000     12940
+
+Confusion matrix:
+ [[6901    0    0]
+ [   0 4900    0]
+ [   0    0 1139]]
+Danger bị bỏ sót thành Normal: 0 / 1139
+======================================================================
+TEST TỔNG HỢP (phủ toàn khoảng, chưa thấy lúc train)
+Macro F1: 1.0 | Accuracy: 1.0
+              precision    recall  f1-score   support
+
+   Normal(0)     1.0000    1.0000    1.0000      2000
+  Warning(1)     1.0000    1.0000    1.0000      2000
+   Danger(2)     1.0000    1.0000    1.0000      2000
+
+    accuracy                         1.0000      6000
+   macro avg     1.0000    1.0000    1.0000      6000
+weighted avg     1.0000    1.0000    1.0000      6000
+
+Confusion matrix:
+ [[2000    0    0]
+ [   0 2000    0]
+ [   0    0 2000]]
+Danger bị bỏ sót thành Normal: 0 / 2000
+train (10k mẫu)    macro-F1 = 0.9999
+val                macro-F1 = 1.0000
+test thật          macro-F1 = 1.0000
+test tổng hợp      macro-F1 = 1.0000
+
+Chênh lệch train - test thật     : -0.0001
+Chênh lệch train - test tổng hợp : -0.0001
+-> Nếu 2 chênh lệch này nhỏ (< ~0.02) thì KHÔNG overfitting.
+Saved: out_gru/gru_classifier.pth và out_gru/gru_config.json
+/tmp/claude-0/-home-claude/a26dd074-00b4-54e3-a552-9214702b14aa/scratchpad/kltn_v3/train_gru.py:321: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter has become the default. Learn more about the new export logic: https://docs.pytorch.org/docs/stable/onnx_export.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html
+  torch.onnx.export(export_model, dummy, ONNX_OUT_PATH, input_names=["input"], output_names=["probs"], dynamo=False,
+/usr/local/lib/python3.13/site-packages/torch/onnx/_internal/torchscript_exporter/symbolic_opset9.py:4604: UserWarning: Exporting a model to ONNX with a batch_size other than 1, with a variable length with GRU can cause an error when running the ONNX model with a different batch size. Make sure to save the model with a batch size of 1, or define the initial states (h0/c0) as inputs of the model. 
+  return _generic_rnn(
+Saved: out_gru/gru_classifier.onnx
+Sai khác lớn nhất ONNX vs PyTorch: 1.1920928955078125e-07 (phải < 1e-4)
+Khớp nhãn: True
+SAVED REPORT
+EXIT 0

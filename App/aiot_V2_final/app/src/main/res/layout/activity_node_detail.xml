@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0B140E"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#142519"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:paddingHorizontal="16dp">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="← "
+            android:textColor="#2ECC71"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="CHI TIẾT NODE (Luống Cải A)"
+            android:textColor="#E2F0E5"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- ============== SỐ LIỆU HIỆN TẠI ============== -->
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MÔI TRƯỜNG KHÔNG KHÍ" android:textColor="#8FA694" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="#142519" app:cardCornerRadius="12dp" android:layout_marginBottom="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:id="@+id/tvAirTemp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Nhiệt độ khí: --°C" android:textColor="#E2F0E5" android:textSize="16sp" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvAirHum" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Độ ẩm khí: --%" android:textColor="#E2F0E5" android:textSize="16sp" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvLight" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cường độ sáng: -- Lux" android:textColor="#E2F0E5" android:textSize="16sp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MÔI TRƯỜNG ĐẤT (CẢM BIẾN 7 IN 1)" android:textColor="#8FA694" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="#142519" app:cardCornerRadius="12dp" android:layout_marginBottom="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:id="@+id/tvSoilTemp" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Nhiệt độ đất: --°C" android:textColor="#E2F0E5" android:textSize="16sp" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvSoilHum" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Độ ẩm đất: --%" android:textColor="#E2F0E5" android:textSize="16sp" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvPH" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Độ pH: --" android:textColor="#E2F0E5" android:textSize="16sp" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvNPK" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Dinh dưỡng NPK: N:--, P:--, K:--" android:textColor="#E2F0E5" android:textSize="16sp" android:layout_marginBottom="8dp"/>
+                    <TextView android:id="@+id/tvEC" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Độ dẫn điện EC: -- mS/cm" android:textColor="#E2F0E5" android:textSize="16sp"/>
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- ============== DU BAO LSTM (MOVED UP - dong thu 3, la muc TUY CHON) ============== -->
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="DỰ BÁO 60 PHÚT TỚI (TÙY CHỌN)" android:textColor="#8FA694" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="#142519" app:cardCornerRadius="12dp" android:layout_marginBottom="16dp">
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+                    <TextView android:id="@+id/tvForecastStatus" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Chưa có dự báo nào. Bấm nút bên dưới để xem dự báo mới nhất." android:textColor="#E2F0E5" android:textSize="14sp" android:layout_marginBottom="6dp"/>
+                    <TextView android:id="@+id/tvForecastValues" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textColor="#E2F0E5" android:textSize="13sp" android:layout_marginBottom="12dp"/>
+                    <Button
+                        android:id="@+id/btnRunForecast"
+                        android:layout_width="match_parent"
+                        android:layout_height="45dp"
+                        android:backgroundTint="#2ECC71"
+                        android:text="XEM DỰ BÁO MỚI NHẤT"
+                        android:textColor="#FFFFFF"
+                        android:textSize="13sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <!-- ============== BIỂU ĐỒ ============== -->
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="BIỂU ĐỒ THEO THỜI GIAN" android:textColor="#8FA694" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Nhiệt độ (°C)" android:textColor="#E2F0E5" android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="200dp" app:cardBackgroundColor="#142519" app:cardCornerRadius="12dp" android:layout_marginBottom="16dp">
+                <com.github.mikephil.charting.charts.LineChart
+                    android:id="@+id/chartTemp"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="8dp"/>
+            </androidx.cardview.widget.CardView>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Độ ẩm (%)" android:textColor="#E2F0E5" android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="200dp" app:cardBackgroundColor="#142519" app:cardCornerRadius="12dp" android:layout_marginBottom="16dp">
+                <com.github.mikephil.charting.charts.LineChart
+                    android:id="@+id/chartHum"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="8dp"/>
+            </androidx.cardview.widget.CardView>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Ánh sáng (Lux)" android:textColor="#E2F0E5" android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="200dp" app:cardBackgroundColor="#142519" app:cardCornerRadius="12dp" android:layout_marginBottom="16dp">
+                <com.github.mikephil.charting.charts.LineChart
+                    android:id="@+id/chartLight"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="8dp"/>
+            </androidx.cardview.widget.CardView>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="pH" android:textColor="#E2F0E5" android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="200dp" app:cardBackgroundColor="#142519" app:cardCornerRadius="12dp" android:layout_marginBottom="16dp">
+                <com.github.mikephil.charting.charts.LineChart
+                    android:id="@+id/chartPh"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="8dp"/>
+            </androidx.cardview.widget.CardView>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="EC (mS/cm)" android:textColor="#E2F0E5" android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="200dp" app:cardBackgroundColor="#142519" app:cardCornerRadius="12dp" android:layout_marginBottom="16dp">
+                <com.github.mikephil.charting.charts.LineChart
+                    android:id="@+id/chartEc"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="8dp"/>
+            </androidx.cardview.widget.CardView>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Dinh dưỡng NPK" android:textColor="#E2F0E5" android:textSize="13sp" android:layout_marginBottom="4dp"/>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="200dp" app:cardBackgroundColor="#142519" app:cardCornerRadius="12dp" android:layout_marginBottom="20dp">
+                <com.github.mikephil.charting.charts.LineChart
+                    android:id="@+id/chartNpk"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:padding="8dp"/>
+            </androidx.cardview.widget.CardView>
+
+            <!-- ============== LỊCH SỬ DỮ LIỆU ============== -->
+
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="LỊCH SỬ DỮ LIỆU (MỚI NHẤT TRƯỚC)" android:textColor="#8FA694" android:textStyle="bold" android:layout_marginBottom="8dp"/>
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvHistory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:nestedScrollingEnabled="false"
+                android:layout_marginBottom="20dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

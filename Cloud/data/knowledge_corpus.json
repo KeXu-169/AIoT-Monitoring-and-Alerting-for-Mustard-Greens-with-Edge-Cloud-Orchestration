@@ -1,0 +1,236 @@
+[
+  {
+    "id": "ph_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "ph",
+    "text": "pH đất là chỉ số đo độ chua/kiềm của đất, thang đo từ 0-14. Cải bẹ xanh phát triển tốt nhất ở pH 5.5-6.5, hơi chua nhẹ. pH quá thấp (<5.5) làm giảm khả năng hấp thu phốt pho và các vi lượng; pH quá cao (>7) làm giảm hấp thu sắt, kẽm, mangan."
+  },
+  {
+    "id": "ph_02",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "ph",
+    "text": "Khi pH lệch khỏi ngưỡng tối ưu, cây vẫn có thể sống nhưng hấp thu dinh dưỡng kém hiệu quả hơn, dù đất có đủ N-P-K. Điều chỉnh pH thường dùng vôi (tăng pH) hoặc lưu huỳnh/phân chua sinh lý (giảm pH)."
+  },
+  {
+    "id": "ec_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "ec",
+    "text": "EC (Electrical Conductivity - độ dẫn điện) phản ánh gián tiếp tổng nồng độ muối hòa tan trong dung dịch đất, đơn vị mS/cm hoặc µS/cm. EC cao đồng nghĩa nồng độ muối/dinh dưỡng cao, EC quá cao có thể gây stress thẩm thấu khiến rễ khó hấp thu nước."
+  },
+  {
+    "id": "ec_02",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "ec",
+    "text": "Với cải bẹ xanh trên đất xám bạc màu, EC tối ưu thường trong khoảng 0.5-2.0 mS/cm tùy giai đoạn sinh trưởng. EC vượt trần làm tích lũy muối, gây cháy lá (leaf burn), còn EC quá thấp cho thấy đất nghèo dinh dưỡng."
+  },
+  {
+    "id": "npk_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "npk",
+    "text": "N (Nitơ): giúp cây phát triển thân lá xanh tốt. Thiếu N: lá vàng từ lá già trước. Thừa N: cây yếu, dễ đổ ngã, dễ sâu bệnh."
+  },
+  {
+    "id": "npk_02",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "npk",
+    "text": "P (Phốt pho): giúp rễ phát triển khỏe. Thiếu P: rễ kém, lá có thể ngả tím. K (Kali): giúp cây cứng cáp, tăng đề kháng. Thiếu K: mép lá cháy vàng."
+  },
+  {
+    "id": "npk_03",
+    "source": "Phuong phap luan rieng cua de tai (xem muc calibration trong khoa luan)",
+    "category": "npk",
+    "text": "Cảm biến đất 7-in-1 (RS485) thường suy ra N/P/K bằng công thức tuyến tính từ giá trị EC đo được (ví dụ N = 0.0521 x EC_true), không phải phép đo hóa học trực tiếp ion. Vì vậy giá trị NPK từ cảm biến này mang tính tương đối, chỉ dùng để tham khảo xu hướng, không thay thế phân tích đất trong phòng thí nghiệm."
+  },
+  {
+    "id": "soil_moisture_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "watering",
+    "text": "Độ ẩm đất (soil moisture, % VMC - Volumetric Water Content) cần duy trì trên ngưỡng sàn (ví dụ 18% VMC với đất xám bạc màu) để rễ không bị khô hạn. Vượt quá ngưỡng trần dễ gây úng nước, thiếu oxy cho rễ."
+  },
+  {
+    "id": "temp_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "temperature",
+    "text": "Nhiệt độ không khí ảnh hưởng tốc độ quang hợp và hấp thu dinh dưỡng của cải bẹ xanh. Nhiệt độ quá cao (>32°C) làm cây bị stress nhiệt, giảm năng suất; quá thấp (<15°C) làm chậm sinh trưởng."
+  },
+  {
+    "id": "humidity_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "air_humidity",
+    "text": "Độ ẩm không khí cao kéo dài (đặc biệt kết hợp mưa) làm tăng nguy cơ nấm bệnh trên lá. Ngưỡng cảnh báo độ ẩm không khí thường được gate thêm bởi dữ liệu mưa (ví dụ từ Open-Meteo API) để tránh báo động giả khi trời khô ráo."
+  },
+  {
+    "id": "light_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "light",
+    "text": "Cải bẹ xanh là cây ưa sáng trung bình, ngưỡng ánh sáng khuyến nghị thường dưới 25000 lux để tránh cháy lá do nắng quá gắt, đồng thời vẫn đủ sáng cho quang hợp."
+  },
+  {
+    "id": "watering_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "watering",
+    "text": "Thời điểm tưới nước tốt nhất trong ngày cho cải bẹ xanh là sáng sớm hoặc chiều mát, tránh tưới vào giữa trưa nắng gắt (để nước bốc hơi nhanh, gây sốc nhiệt cho rễ) và tránh tưới quá muộn vào buổi tối (độ ẩm cao kéo dài qua đêm dễ sinh nấm bệnh)."
+  },
+  {
+    "id": "watering_02",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "watering",
+    "text": "Không có tần suất tưới cố định cho cải bẹ xanh. Nên tưới khi độ ẩm đất gần 18% VMC (với đất xám bạc màu), không theo lịch cứng. Tưới quá thường xuyên khi đất còn ẩm dễ gây úng nước, rễ yếu."
+  },
+  {
+    "id": "leaf_yellow_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "leaf_yellow",
+    "text": "Lá cải bẹ xanh bị vàng có thể do nhiều nguyên nhân: (1) thiếu Nitơ - vàng từ lá già phía dưới trước, (2) đất quá ẩm (do tưới nhiều, mưa nhiều, hoặc thoát nước kém) gây úng nước thiếu oxy ở rễ, (3) thiếu ánh sáng kéo dài, (4) pH đất lệch ngưỡng làm giảm hấp thu dinh dưỡng dù đất không thiếu chất, (5) sâu bệnh tấn công rễ hoặc lá."
+  },
+  {
+    "id": "leaf_yellow_02",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "leaf_yellow",
+    "text": "Để phân biệt nguyên nhân lá vàng: vàng đều từ lá già, cây vẫn cứng cáp thường liên quan dinh dưỡng (N); vàng kèm héo, đất ẩm ướt kéo dài thường liên quan úng nước; vàng lốm đốm kèm đốm lá hoặc côn trùng thường liên quan sâu bệnh - nên kiểm tra trực tiếp hiện trường để xác định chính xác, không chỉ dựa vào 1 dấu hiệu."
+  },
+  {
+    "id": "growth_stage_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "growth_stage",
+    "text": "Cải bẹ xanh trải qua 4 giai đoạn chính: Nảy mầm (vài ngày đầu, cần giữ ẩm đất ổn định, tránh ánh sáng quá gắt), Cây con/Seedling (1-2 tuần, rễ còn yếu, cần tưới nhẹ đều, tránh úng nước), Sinh trưởng/Vegetative (giai đoạn phát triển thân lá mạnh nhất, nhu cầu dinh dưỡng và nước cao nhất), Thu hoạch/Harvest (cây đạt kích thước thu hoạch, giảm tưới/bón phân trước thu hoạch vài ngày)."
+  },
+  {
+    "id": "growth_stage_02",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "growth_stage",
+    "text": "Ở giai đoạn Sinh trưởng, cải bẹ xanh cần EC và độ ẩm đất ổn định nhất vì đây là giai đoạn quyết định năng suất thân lá. Ở giai đoạn Thu hoạch, nên giảm bón phân đạm (N) để tránh tích lũy nitrat trong lá, đồng thời theo dõi sâu bệnh kỹ vì đây là giai đoạn lá non dễ bị tấn công nhất."
+  },
+  {
+    "id": "fertilizing_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "fertilizing",
+    "text": "Bón phân cho cải bẹ xanh nên chia làm nhiều lần nhỏ thay vì 1 lần liều cao, giúp cây hấp thu đều và giảm rủi ro cháy rễ do nồng độ muối tăng đột ngột (thể hiện qua EC tăng mạnh). Nên theo dõi EC trước và sau khi bón để đánh giá hiệu quả."
+  },
+  {
+    "id": "fertilizing_02",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "fertilizing",
+    "text": "Bón phân quá nhiều cho cải bẹ xanh sẽ làm EC đất tăng mạnh, gây cháy rễ/cháy lá, mất cân bằng dinh dưỡng, và tích lũy nitrat trong lá (không tốt cho sức khỏe người ăn). Nếu nghi ngờ đã bón quá nhiều, cần ngừng bón thêm, tưới nước để pha loãng muối trong đất (CHỈ khi đất đã thoát nước tốt, không còn dấu hiệu úng), và kiểm tra lại EC để đánh giá."
+  },
+  {
+    "id": "pest_disease_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "pest_disease",
+    "text": "Các vấn đề thường gặp trên cải bẹ xanh: sâu xanh/sâu tơ ăn lá (thấy lỗ chỗ, phân sâu trên lá), rầy/bọ phấn nhỏ (lá xoăn, có chất dính trên lá), bệnh thối nhũn do vi khuẩn (thân/rễ mềm nhũn, mùi hôi trong điều kiện ẩm ướt). Nếu nghi ngờ sâu bệnh nặng, nên tham khảo ý kiến cán bộ nông nghiệp địa phương hoặc chuyên gia thay vì tự ý dùng thuốc với liều lượng không rõ."
+  },
+  {
+    "id": "harvest_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "harvest",
+    "text": "Cải bẹ xanh thường thu hoạch sau 30-45 ngày tùy điều kiện khí hậu và giống, khi lá đạt kích thước mong muốn và trước khi cây ra hoa (trừ hoa làm lá dai, đắng, giảm chất lượng). Nên thu hoạch vào sáng sớm khi lá còn tươi, tránh thu hoạch ngay sau mưa hoặc tưới để giảm hư hỏng khi bảo quản."
+  },
+  {
+    "id": "gov_thoi_vu_01",
+    "source": "So NN&PTNT Ha Tinh - Trang thong tin dien tu Nong thon moi, muc 'Ky thuat trong cai be xanh' (nongthonmoi.hatinh.gov.vn)",
+    "category": "season",
+    "text": "Cải bẹ xanh có thể trồng quanh năm, nhưng vụ Đông Xuân cho năng suất cao hơn. Nếu trồng vào vụ Hè cần làm giàn che nắng và có hệ thống nước tưới đầy đủ để bù lại lượng bốc hơi cao."
+  },
+  {
+    "id": "gov_dat_trong_texture_01",
+    "source": "So NN&PTNT Ha Tinh - Trang thong tin dien tu Nong thon moi (nongthonmoi.hatinh.gov.vn)",
+    "category": "soil_prep",
+    "text": "Về loại đất: cải bẹ xanh trồng được trên nhiều loại đất, nhưng đất lý tưởng cần tơi xốp, nhiều mùn, thoát nước tốt vào mùa mưa và chủ động tưới tiêu vào mùa khô."
+  },
+  {
+    "id": "gov_lam_dat_01",
+    "source": "So NN&PTNT Ha Tinh - Trang thong tin dien tu Nong thon moi (nongthonmoi.hatinh.gov.vn); noi dung tuong tu cung xuat hien tren Farmvina Nong Nghiep",
+    "category": "soil_prep",
+    "text": "Về bước làm đất trước khi trồng: cày bừa, dọn sạch cỏ dại và tàn dư vụ trước, bón vôi và phân hữu cơ, phơi ải đất khoảng 10-14 ngày trước khi gieo trồng cải bẹ xanh."
+  },
+  {
+    "id": "gieo_hat_01",
+    "source": "Farmvina Nong Nghiep - 'Ky thuat trong cai be xanh' (nongnghiep.farmvina.com)",
+    "category": "seeding",
+    "text": "Để tăng tỷ lệ nảy mầm, hạt giống cải bẹ xanh nên được ngâm trong nước ấm (khoảng 40-50°C) từ 1-2 giờ, sau đó ủ tiếp 24 giờ đến khi hạt nứt nanh mới đem gieo. Thường gieo 2 hạt mỗi bầu ươm."
+  },
+  {
+    "id": "khoang_cach_trong_01",
+    "source": "Nongphu.net - 'Ky thuat trong va cham soc rau cai be xanh cua nhung nong dan lam kinh te gioi'",
+    "category": "planting_spacing",
+    "text": "Khoảng cách gieo hàng thường khoảng 10cm giữa các hạt/hàng. Nếu cấy con, khoảng cách cây phổ biến là 15x20cm. Lượng giống: gieo thẳng khoảng 300-400g hoặc cấy khoảng 70-100g cho mỗi 1.000 m²."
+  },
+  {
+    "id": "bon_thuc_01",
+    "source": "Farmvina Nong Nghiep / Nongphu.net (noi dung tuong tu xuat hien o ca 2 nguon)",
+    "category": "fertilizing",
+    "text": "Trong suốt vụ, cải bẹ xanh thường cần bón thúc 5-7 lần, điều chỉnh lượng phân theo tốc độ sinh trưởng và màu sắc thân lá (lá nhạt màu có thể cần bón thêm đạm). Trước khi thu hoạch khoảng 2 ngày nên ngừng bón dinh dưỡng, chỉ tưới nước để giảm tích lũy nitrat trong lá và tránh dư lượng phân bón."
+  },
+  {
+    "id": "luan_canh_01",
+    "source": "Nongphu.net - 'Ky thuat trong va cham soc rau cai be xanh cua nhung nong dan lam kinh te gioi'",
+    "category": "crop_rotation",
+    "text": "Để hạn chế sâu bệnh tích lũy trong đất, không nên trồng liên tục nhiều vụ cây họ cải (bao gồm cải bẹ xanh) trên cùng 1 chân đất. Nên luân canh với các cây khác họ như xà lách, rau dền, mồng tơi hoặc rau gia vị."
+  },
+  {
+    "id": "kim_loai_nang_01",
+    "source": "Bo Nong nghiep va Moi truong / Du an SAFEGRO (2025) - 'Huong dan thuc hanh san xuat rau an toan, ben vung', NXB Nong nghiep, trich dan nghien cuu Nguyen Thi Giang (2021)",
+    "category": "heavy_metal",
+    "text": "Cải xanh (Brassica juncea) hấp thu Cadimi (Cd) từ đất cao hơn xà lách xoăn và mồng tơi. Nên tránh trồng trên đất từng bị ô nhiễm kim loại nặng, ví dụ đất từng qua canh tác công nghiệp."
+  },
+  {
+    "id": "intl_soil_01",
+    "source": "Missouri Botanical Garden Plant Finder - 'Brassica juncea' (missouribotanicalgarden.org), doi chieu voi NC State Extension Plant Toolbox",
+    "category": "soil_prep",
+    "text": "Theo tài liệu quốc tế (Missouri Botanical Garden, NC State Extension), Brassica juncea (cải bẹ xanh) phát triển tốt nhất trên đất màu mỡ, giàu hữu cơ, giữ ẩm đều nhưng thoát nước tốt, ưa nắng toàn phần đến bán phần (chịu được bóng râm nhẹ). Đây là điều kiện tương tự với khuyến nghị trong nước về đất tơi xốp, nhiều mùn."
+  },
+  {
+    "id": "intl_watering_01",
+    "source": "NC State Extension - 'Brassica juncea' Plant Toolbox (plants.ces.ncsu.edu)",
+    "category": "watering",
+    "text": "Tài liệu khuyến nông Mỹ (NC State Extension) khuyến nghị tưới nước vào đầu ngày (buổi sáng) để lá kịp khô trước khi trời tối, giảm nguy cơ nấm bệnh do độ ẩm kéo dài trên lá qua đêm - trùng khớp với khuyến nghị 'tránh tưới quá muộn vào buổi tối' trong tài liệu Việt Nam."
+  },
+  {
+    "id": "intl_heavy_metal_01",
+    "source": "NC State Extension Gardener Plant Toolbox - 'Mustard Greens - Brassica juncea' (plants.ces.ncsu.edu)",
+    "category": "heavy_metal",
+    "text": "Tài liệu Mỹ (NC State Extension) ghi nhận Brassica juncea hấp thu kim loại nặng từ đất dễ dàng, được dùng trong phytoremediation (xử lý ô nhiễm đất bằng cây trồng). Kết quả này khớp với nghiên cứu trong nước về khả năng hấp thu Cadimi cao của cải xanh."
+  },
+  {
+    "id": "intl_harvest_01",
+    "source": "Missouri Botanical Garden Plant Finder - 'Brassica juncea' (missouribotanicalgarden.org)",
+    "category": "harvest",
+    "text": "Tài liệu quốc tế (Missouri Botanical Garden) ghi nhận Brassica juncea thường thu hoạch sau 40-50 ngày từ khi gieo. Kết hợp với tài liệu Việt Nam (30-45 ngày), khoảng thời gian thu hoạch chung có thể coi là 30-50 ngày tùy giống và điều kiện khí hậu."
+  },
+  {
+    "id": "intl_pest_01",
+    "source": "Arkansas Cooperative Extension Service (uaex.uada.edu); UC ANR California (ucanr.edu) - 'Mustard Greens Growing Information'",
+    "category": "pest_disease",
+    "text": "Tài liệu khuyến nông Mỹ ghi nhận các loại sâu hại phổ biến trên Brassica juncea gồm: bọ nhảy (flea beetles), sâu róm/sâu xanh (caterpillars, armyworms), rệp (aphids), và ốc sên/ốc bươu (slugs, snails) - tương đồng với các loại sâu bệnh phổ biến được ghi nhận trong tài liệu Việt Nam (sâu xanh/sâu tơ, rầy/bọ phấn)."
+  },
+  {
+    "id": "ec_03",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "ec",
+    "text": "Để giảm EC đất khi đã quá cao, KHÔNG được bón thêm bất kỳ loại phân bón nào (kể cả kali) vì mọi loại phân bón đều làm TĂNG EC, không giảm. Cách đúng: tạm ngừng bón phân, tưới nước sạch để pha loãng muối trong đất (CHỈ khi đất đã thoát nước tốt, không còn úng), và đợi kiểm tra lại EC sau khi đất ổn định."
+  },
+  {
+    "id": "watering_03",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "watering",
+    "text": "Phân biệt cây thiếu nước và cây bị úng nước: THIẾU NƯỚC - đất khô, lá mềm rũ nhưng phục hồi nhanh sau khi tưới. ÚNG NƯỚC - đất ẩm ướt liên tục, lá vàng hoặc héo nhưng KHÔNG phục hồi sau khi tưới thêm (tưới thêm làm nặng hơn), có thể kèm mùi hôi ở rễ. Khi nghi ngờ úng nước: ngừng tưới ngay, kiểm tra rãnh/khả năng thoát nước, KHÔNG đào xới quanh gốc vì có thể làm tổn thương rễ đang yếu; đợi đất khô bớt rồi kiểm tra lại tình trạng rễ."
+  },
+  {
+    "id": "after_rain_01",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "watering",
+    "text": "Sau mưa lớn, nên kiểm tra: đất có bị đọng nước/thoát nước kém không, tránh tưới thêm ngay sau mưa, kiểm tra rễ có dấu hiệu úng (mềm, thối, mùi hôi) không, và tạm hoãn bón phân cho đến khi đất ráo bớt."
+  },
+  {
+    "id": "pest_disease_02",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "pest_disease",
+    "text": "Lá bị thủng nhiều lỗ nhỏ nhưng không thấy sâu trên lá có thể do sâu hoạt động về đêm (như sâu tơ, sâu xanh) đã ẩn dưới mặt lá hoặc trong đất gần gốc. Nên kiểm tra mặt dưới lá và quanh gốc cây vào buổi tối hoặc sáng sớm để phát hiện."
+  },
+  {
+    "id": "leaf_yellow_03",
+    "source": "Tong hop kien thuc nong hoc pho thong (khong trich nguon cu the)",
+    "category": "leaf_yellow",
+    "text": "Lá non nhỏ và nhạt màu (khác với vàng ở lá già) thường liên quan đến thiếu dinh dưỡng tổng thể (đặc biệt Nitơ khi cây đang sinh trưởng mạnh) hoặc thiếu ánh sáng. Cần kiểm tra cả 2 yếu tố này, không chỉ riêng 1 nguyên nhân."
+  }
+]

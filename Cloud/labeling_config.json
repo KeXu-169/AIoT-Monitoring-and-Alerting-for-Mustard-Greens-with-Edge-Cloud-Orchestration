@@ -1,0 +1,62 @@
+{
+  "version": "v2",
+  "scoring": "0 trong optimal; 1 trong [warn_low, optimal_low) hoac (optimal_high, warn_high]; con lai 2",
+  "thresholds": {
+    "AirTemp": {
+      "optimal": [
+        15,
+        29
+      ],
+      "warn_low": 12,
+      "warn_high": 31
+    },
+    "SoilTemp": {
+      "optimal": [
+        20,
+        30
+      ],
+      "warn_low": 17,
+      "warn_high": 33
+    },
+    "AirHumidity": {
+      "optimal": [
+        60,
+        85
+      ],
+      "warn_low": 55,
+      "warn_high": 92
+    },
+    "SoilHumidity": {
+      "optimal": [
+        18,
+        60
+      ],
+      "warn_low": 12,
+      "warn_high": 70
+    },
+    "pH": {
+      "optimal": [
+        5.5,
+        6.5
+      ],
+      "warn_low": 5.2,
+      "warn_high": 6.8
+    }
+  },
+  "weights": {
+    "AirTemp": 1.0,
+    "SoilTemp": 1.0,
+    "AirHumidity": 0.5,
+    "SoilHumidity": 1.5,
+    "pH": 1.0
+  },
+  "normal_max": 2.0,
+  "warning_max": 4.0,
+  "column_map": {
+    "AirTemp": "AirTemp(C)",
+    "SoilTemp": "SoilTemp(C)",
+    "AirHumidity": "AirHumidity(%)",
+    "SoilHumidity": "SoilHumidity(%)",
+    "pH": "pH"
+  }
+}

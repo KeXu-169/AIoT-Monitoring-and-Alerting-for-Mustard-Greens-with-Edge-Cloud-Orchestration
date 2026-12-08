@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="14dp"
+    android:background="@drawable/bg_param_card"
+    android:orientation="vertical"
+    android:padding="14dp">
+
+    <!-- Tên thông số -->
+    <TextView
+        android:id="@+id/tvParamLabel"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="Thông số"
+        android:textColor="#E2F0E5"
+        android:textSize="15sp"
+        android:textStyle="bold" />
+
+    <!-- Giá trị hiện tại của 4 mức, cập nhật khi kéo -->
+    <TextView
+        android:id="@+id/tvRangeSummary"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="4dp"
+        android:text="Nguy hiểm &lt; -- | Nguy cơ -- - -- | Bình thường | Nguy cơ -- - -- | Nguy hiểm &gt; --"
+        android:textColor="#8FA694"
+        android:textSize="12sp" />
+
+    <!-- Thanh màu minh họa 5 vùng: Đỏ - Vàng - Xanh - Vàng - Đỏ -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="8dp"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="2dp"
+        android:orientation="horizontal">
+
+        <View
+            android:id="@+id/segDanger1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#F44336" />
+
+        <View
+            android:id="@+id/segWarn1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#FFC107" />
+
+        <View
+            android:id="@+id/segNormal"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#4CAF50" />
+
+        <View
+            android:id="@+id/segWarn2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#FFC107" />
+
+        <View
+            android:id="@+id/segDanger2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:background="#F44336" />
+    </LinearLayout>
+
+    <!-- Thanh trượt 4 mức kéo -->
+    <com.google.android.material.slider.RangeSlider
+        android:id="@+id/rangeSlider"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:thumbColor="#E2F0E5"
+        app:trackColorActive="#2ECC71"
+        app:trackColorInactive="#233229"
+        app:trackHeight="4dp" />
+
+    <!-- Nhãn min / max của thanh trượt -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvSliderMin"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="start"
+            android:text="min"
+            android:textColor="#8FA694"
+            android:textSize="11sp" />
+
+        <TextView
+            android:id="@+id/tvSliderMax"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:gravity="end"
+            android:text="max"
+            android:textColor="#8FA694"
+            android:textSize="11sp" />
+    </LinearLayout>
+
+</LinearLayout>

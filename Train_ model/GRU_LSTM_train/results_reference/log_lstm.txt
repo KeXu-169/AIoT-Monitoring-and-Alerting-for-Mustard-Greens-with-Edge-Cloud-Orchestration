@@ -1,0 +1,21 @@
+train (31657, 60, 13)
+val (4368, 60, 13)
+test (11061, 60, 13)
+epoch  1 train_mse 0.2246 val_mse 0.3015
+epoch  2 train_mse 0.0552 val_mse 0.2612
+epoch  3 train_mse 0.0482 val_mse 0.2537
+epoch  4 train_mse 0.0441 val_mse 0.2729
+epoch  5 train_mse 0.0413 val_mse 0.3040
+epoch  6 train_mse 0.0388 val_mse 0.2783
+epoch  7 train_mse 0.0349 val_mse 0.3165
+epoch  8 train_mse 0.0338 val_mse 0.3175
+epoch  9 train_mse 0.0324 val_mse 0.3166
+epoch 10 train_mse 0.0306 val_mse 0.3222
+epoch 11 train_mse 0.0303 val_mse 0.3122
+early stop
+Target                 MAE    RMSE      R2
+SoilHumidity(%)      5.581   7.403   0.666
+AirTemp(C)           2.193   3.274   0.705
+AirHumidity(%)       9.017  12.365   0.567
+SoilTemp(C)          0.916   1.095   0.695
+done

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_profile"
+            android:title="Hồ sơ cá nhân" />
+        <item
+            android:id="@+id/nav_address"
+            android:title="Cập nhật địa chỉ" />
+        <item
+            android:id="@+id/nav_disease"
+            android:title="Thông tin về bệnh" />
+        <item
+            android:id="@+id/nav_safety"
+            android:title="Cài đặt ngưỡng cảnh báo" />
+	<item
+            android:id="@+id/nav_notification"
+            android:title="Thông báo" />
+        <item
+            android:id="@+id/nav_logout"
+            android:title="Đăng xuất" />
+    </group>
+</menu>

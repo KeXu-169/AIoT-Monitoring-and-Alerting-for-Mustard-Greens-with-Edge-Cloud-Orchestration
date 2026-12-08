@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="0dp"
+    android:layout_height="220dp"
+    android:layout_margin="8dp"
+    android:layout_weight="1"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="6dp"
+    app:cardBackgroundColor="#C8F6D4">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- Tiêu đề -->
+        <TextView
+            android:id="@+id/tvNodeName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NODE 1"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#000000"/>
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="8dp"
+            android:background="#A8D5B5"/>
+
+	<TextView
+            android:id="@+id/tvAiStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🟢 AI: --"
+            android:textColor="#000000"
+            android:textSize="13sp"
+            android:textStyle="bold"/>
+
+	<TextView
+            android:id="@+id/tvThresholdStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🟢 Ngưỡng: --"
+            android:textColor="#000000"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:id="@+id/tvSoilTemp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌡 Đất : -- °C"
+            android:textColor="#000000"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/tvSoilHumidity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💧 Đất : -- %"
+            android:textColor="#000000"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/tvAirTemp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🌤 MT : -- °C"
+            android:textColor="#000000"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/tvAirHumidity"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="☁ MT : -- %"
+            android:textColor="#000000"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/tvLight"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="☀ Lux : --"
+            android:textColor="#000000"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/tvPH"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="pH : --"
+            android:textColor="#000000"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/tvEC"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EC : --"
+            android:textColor="#000000"
+            android:textSize="14sp"/>
+
+        <TextView
+            android:id="@+id/tvNPK"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NPK : --"
+            android:textColor="#000000"
+            android:textSize="14sp"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

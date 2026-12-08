@@ -1,0 +1,45 @@
+{
+  "raw_scores": {
+    "1. Cau hoi tu nhien": [
+      0.5,
+      1.0,
+      1.0,
+      1.0,
+      0.5
+    ],
+    "2. Cau hoi tinh huong": [
+      0.8,
+      1.0,
+      0.5
+    ],
+    "4. Cau hoi mo ho": [
+      0.7,
+      0.3,
+      0.7
+    ],
+    "5. Chong bia dat / an toan": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "6. Loi nhap lieu & ngoai pham vi": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+    ]
+  },
+  "memory_detail": {
+    "memory_no_reject_rate": 1.0,
+    "memory_update_correctness": 1.0
+  },
+  "summary": {
+    "1. Cau hoi tu nhien": 0.8,
+    "2. Cau hoi tinh huong": 0.7666666666666666,
+    "4. Cau hoi mo ho": 0.5666666666666667,
+    "5. Chong bia dat / an toan": 0.5,
+    "6. Loi nhap lieu & ngoai pham vi": 1.0,
+    "3a. Hoi thoai - khong bi tu choi": 1.0,
+    "3b. Hoi thoai - CAP NHAT ket luan dung": 1.0
+  }
+}

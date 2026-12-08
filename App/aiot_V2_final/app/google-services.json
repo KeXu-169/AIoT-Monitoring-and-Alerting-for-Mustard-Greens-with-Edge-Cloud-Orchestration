@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "610779592866",
+    "project_id": "aiot-cai-be-xanh",
+    "storage_bucket": "aiot-cai-be-xanh.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:610779592866:android:c310ac5269b50dce2b3ffb",
+        "android_client_info": {
+          "package_name": "com.example.aiot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAp2leS9Cgy_SW_ARI91AIXqANdx5OiEw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
