@@ -1,116 +1,209 @@
-# AIoT Smart Agriculture – Graduation Thesis
+# AIoT Smart Agriculture Monitoring System
 
-This repository contains the source code, machine learning models, training notebooks, datasets, and experimental results for a graduation thesis on an AIoT-based monitoring and early warning system for mustard greens (*Brassica juncea*).
+This repository contains the source code, datasets, trained models, and experimental results of an AIoT-based smart agriculture monitoring and early warning system for mustard greens (*Brassica juncea*).
 
-The project integrates Edge–Cloud computing, deep learning, and reinforcement learning to monitor environmental conditions, predict agricultural risks, and optimize AI service orchestration.
+The system integrates ESP32 sensor nodes, Raspberry Pi Edge computing, Cloud services, deep learning models, and Deep Q-Network-based Edge–Cloud orchestration.
 
 ## Repository Structure
 
 ```text
 .
+├── App/
+│   └── aiot_V2_final/
+│       ├── app/
+│       │   └── src/
+│       │       ├── main/
+│       │       │   ├── java/com/example/aiot/
+│       │       │   ├── res/
+│       │       │   └── AndroidManifest.xml
+│       │       └── test/
+│       ├── gradle/
+│       ├── build.gradle.kts
+│       ├── settings.gradle.kts
+│       └── gradle.properties
+│
 ├── Cloud/
-│   ├── cloud_server_run.py
 │   ├── agent/
 │   ├── chatbot/
 │   ├── data/
+│   ├── analyze_experiment.py
+│   ├── cloud_server_run.py
+│   ├── eval.py
+│   ├── interactive_test.py
+│   ├── main.py
 │   ├── labeling_config.json
 │   ├── lstm_forecaster.pth
-│   ├── analysis_exp1/
-│   └── experiment_logs/
+│   └── README.md
 │
-├── DQN-CAECO_train/
-│   ├── train.py
-│   ├── env.py
-│   ├── config.py
-│   ├── baseline.py
+├── DATA for KLTN and Research/
+│   ├── calibration_params.json
+│   ├── data_thang_6_7_merged.csv
+│   ├── data_thang_6_synthetic.csv
+│   ├── ph_distribution.csv
 │   ├── evaluate.py
-│   ├── sanity_check.py
-│   ├── demo.py
-│   ├── export_onnx.py
-│   ├── export_dqn_header.py
-│   ├── esp32_eval.py
-│   ├── pi_eval.py
-│   └── models/
+│   ├── gen_june.py
+│   ├── split_dataset.py
+│   └── Experimental figures (.png, .svg)
 │
-└── GRU_LSTM_train/
-    ├── GRU_training.ipynb
-    ├── LSTM_training.ipynb
-    ├── common.py
-    ├── labeling_config.json
-    ├── dataset_labeled.csv
-    ├── final_models/
-    └── results_reference/
+├── Edge/
+│   ├── Edge_system.py
+│   ├── dqn_caeco.onnx
+│   ├── gru_classifier.onnx
+│   ├── gru_config.json
+│   └── labeling_config.json
+│
+├── Node/
+│   └── Raw_node_esp32.ino
+│
+└── Train_ model/
+    ├── DQN-CAECO_train/
+    │   ├── esp32_dqn/
+    │   ├── logs/
+    │   ├── models/
+    │   ├── baseline.py
+    │   ├── config.py
+    │   ├── env.py
+    │   ├── train.py
+    │   ├── evaluate.py
+    │   ├── export_onnx.py
+    │   ├── esp32_eval.py
+    │   └── pi_eval.py
+    │
+    └── GRU_LSTM_train/
+        ├── final_models/
+        ├── results_reference/
+        ├── common.py
+        ├── dataset_labeled.csv
+        ├── GRU_training.ipynb
+        ├── LSTM_training.ipynb
+        └── labeling_config.json
 ```
 
 ## Main Components
 
-### 1. Cloud System
+### 1. Android Application
 
-The Cloud component provides forecasting, chatbot, RAG, and AI Agent functionalities.
+**Location:** `App/aiot_V2_final/`
 
-- `cloud_server_run.py`: Main server with `/forecast` and `/chat` endpoints.
-- `agent/`: AI Agent orchestration, RAG integration, threshold lookup, and LLM client.
-- `chatbot/`: RAG-based chatbot and RAGAS/category evaluation.
-- `data/`: Knowledge base, FAISS index, and agricultural threshold configuration.
-- `labeling_config.json`: Labeling configuration.
+Android application developed using Kotlin and Gradle.
+
+The application provides the user interface for interacting with the agricultural monitoring system.
+
+Main functionalities include:
+
+- User authentication and profile management.
+- Sensor node monitoring and environmental data visualization.
+- Historical data monitoring.
+- Notifications and warning management.
+- Agricultural disease information management.
+- AI chatbot interaction.
+- Environmental threshold configuration.
+
+### 2. Cloud System
+
+**Location:** `Cloud/`
+
+Cloud-side services provide AI forecasting, chatbot, RAG, and AI Agent functionalities.
+
+- `cloud_server_run.py`: Main Cloud server.
+- `agent/`: AI Agent orchestration, LLM client, RAG, and threshold lookup.
+- `chatbot/`: RAG-based chatbot and evaluation scripts.
+- `data/`: Knowledge base, FAISS index, and agricultural threshold data.
 - `lstm_forecaster.pth`: LSTM forecasting model.
-- `analysis_exp1/` and `experiment_logs/`: Experimental analysis and logs from the 20-hour evaluation.
+- Experiment analysis and evaluation scripts.
 
-### 2. DQN-CAECO Training
+### 3. Dataset and Experimental Data
 
-This component implements the Deep Q-Network-based CAECO orchestration algorithm.
+**Location:** `DATA for KLTN and Research/`
+
+Contains datasets, calibration parameters, data processing scripts, and experimental visualization files used in the research.
 
 Main files:
 
-- `train.py`: Main DQN training script.
-- `env.py`: Reinforcement learning environment.
-- `config.py`: Training and environment configurations.
-- `baseline.py`: Baseline evaluation.
-- `evaluate.py`: Model evaluation.
-- `sanity_check.py`: Environment and model validation.
-- `demo.py`: Demonstration script.
-- `export_onnx.py`: ONNX model export.
-- `export_dqn_header.py`: Header generation for embedded deployment.
-- `esp32_eval.py` and `pi_eval.py`: Model evaluation on ESP32-S3 and Raspberry Pi 5.
+- `data_thang_6_7_merged.csv`
+- `data_thang_6_synthetic.csv`
+- `calibration_params.json`
+- `ph_distribution.csv`
+- `evaluate.py`
+- `gen_june.py`
+- `split_dataset.py`
 
-The training environment models five agricultural risk levels and three network conditions.
+### 4. Edge Computing
 
-The `models/` directory contains previous experimental models (V1–V6) and the final model (V7).
+**Location:** `Edge/`
 
-### 3. GRU and LSTM Training
+Contains the Raspberry Pi Edge-side implementation and deployed AI models.
 
-This component contains the training notebooks, dataset, configurations, and final models.
+- `Edge_system.py`: Main Edge system implementation.
+- `gru_classifier.onnx`: GRU risk classification model.
+- `dqn_caeco.onnx`: DQN-CAECO orchestration model.
+- `gru_config.json`: GRU model configuration.
+- `labeling_config.json`: Risk labeling configuration.
 
-- `GRU_training.ipynb`: GRU model training for Edge-side risk classification.
-- `LSTM_training.ipynb`: LSTM model training for Cloud-side forecasting.
-- `common.py`: Shared functions for data loading, dataset splitting, and normalization.
-- `labeling_config.json`: Shared labeling thresholds and weights.
-- `dataset_labeled.csv`: Labeled dataset containing 52,958 records.
-- `final_models/`: Final GRU and LSTM model artifacts and configurations.
-- `results_reference/`: Training logs, test reports, and dataset statistics for reference.
+### 5. ESP32 Sensor Node
 
-## Models and Experimental Results
+**Location:** `Node/`
 
-The repository includes:
+Contains ESP32 firmware for sensor data acquisition and communication.
 
-- GRU classification models for Edge-side risk assessment.
-- LSTM forecasting model for Cloud-side prediction.
-- DQN-CAECO reinforcement learning models for adaptive Edge–Cloud orchestration.
-- ONNX model artifacts for deployment and evaluation.
-- Training logs, evaluation reports, and experimental analysis.
+- `Raw_node_esp32.ino`: ESP32 sensor node firmware.
 
-## Security and Data Management
+### 6. Model Training and Evaluation
 
-For security reasons, sensitive credentials and runtime database files must not be committed to this public repository.
+**Location:** `Train_ model/`
 
-In particular, do not upload:
+Contains training, evaluation, model export, and experimental artifacts.
 
-- Firebase service account keys or other private credentials.
-- Runtime databases containing operational or personal data.
-- Local configuration files containing API keys or access tokens.
+**DQN-CAECO**
 
-Required credentials and runtime databases should be configured separately in the local deployment environment.
+`DQN-CAECO_train/` contains:
 
-## Project Scope
+- DQN training environment and configuration.
+- Training and evaluation scripts.
+- Baseline comparison.
+- ONNX export utilities.
+- ESP32 and Raspberry Pi evaluation scripts.
+- Model checkpoints and training logs.
+- ESP32 DQN implementation.
 
-This repository is part of an academic graduation thesis project focusing on AIoT-based smart agriculture, deep learning-based monitoring and forecasting, and reinforcement learning-based Edge–Cloud orchestration.
+**GRU and LSTM**
+
+`GRU_LSTM_train/` contains:
+
+- `GRU_training.ipynb`: GRU model training.
+- `LSTM_training.ipynb`: LSTM model training.
+- `common.py`: Shared data processing utilities.
+- `dataset_labeled.csv`: Labeled training dataset.
+- `final_models/`: Final trained model artifacts.
+- `results_reference/`: Training logs and evaluation reports.
+
+## Technologies
+
+- **Embedded Systems:** ESP32
+- **Edge Computing:** Raspberry Pi
+- **Mobile Development:** Android, Kotlin, Gradle
+- **Cloud Computing:** Python-based Cloud services
+- **Deep Learning:** GRU, LSTM
+- **Reinforcement Learning:** Deep Q-Network (DQN)
+- **Model Deployment:** ONNX
+- **AI Applications:** LLM, RAG, AI Agent
+- **Vector Search:** FAISS
+
+## Security Notice
+
+Sensitive credentials and runtime data must not be committed to a public repository.
+
+Before publishing, ensure that the following files are excluded:
+
+- `google-services.json` if it contains project credentials or configuration that should remain private.
+- `local.properties`
+- `edge_data.db` and other runtime databases.
+- Firebase service account keys.
+- API keys, access tokens, and other private credentials.
+- Local build artifacts, caches, and IDE-specific files.
+
+Use environment variables or local configuration files for sensitive settings.
+
+## Project Purpose
+
+This repository serves as the implementation and experimental resource for an academic graduation thesis on AIoT-based smart agriculture, focusing on environmental monitoring, agricultural risk prediction, and adaptive Edge–Cloud AI orchestration.
